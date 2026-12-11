@@ -18,7 +18,7 @@
 			"Added Pavilion mod town support"
 		]
 	},
-	"modType" : "Translation",
+	"modType" : "Other",
 	"softDepends" : [
 		"hota",
 		"ruins-town",
